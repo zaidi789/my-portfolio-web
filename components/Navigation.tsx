@@ -29,7 +29,7 @@ const Navigation = () => {
       setIsScrolled(window.scrollY > 50);
 
       // Update active section based on scroll position
-      const sections = navItems.map((item) => item.href.slice(1));
+      const sections = navItems.map((item) => item.href.replace(/^\/?#/, ""));
       const current = sections.find((section) => {
         const element = document.getElementById(section);
         if (element) {
@@ -107,34 +107,37 @@ const Navigation = () => {
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center gap-8">
-              {navItems.map((item, index) => (
-                <motion.button
-                  key={item.label}
-                  initial={{ opacity: 0, y: -20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.1, duration: 0.5 }}
-                  onClick={() => scrollToSection(item.href)}
-                  className={`relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary ${
-                    activeSection === item.href.slice(1)
-                      ? "text-primary"
-                      : "text-muted-foreground"
-                  }`}
-                >
-                  {item.label}
-                  {activeSection === item.href.slice(1) && (
-                    <motion.div
-                      layoutId="activeTab"
-                      className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary rounded-full"
-                      initial={false}
-                      transition={{
-                        type: "spring",
-                        stiffness: 500,
-                        damping: 30,
-                      }}
-                    />
-                  )}
-                </motion.button>
-              ))}
+              {navItems.map((item, index) => {
+                const sectionKey = item.href.replace(/^\/?#/, "");
+                return (
+                  <motion.button
+                    key={item.label}
+                    initial={{ opacity: 0, y: -20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: index * 0.1, duration: 0.5 }}
+                    onClick={() => scrollToSection(item.href)}
+                    className={`relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary ${
+                      activeSection === sectionKey
+                        ? "text-primary"
+                        : "text-muted-foreground"
+                    }`}
+                  >
+                    {item.label}
+                    {activeSection === sectionKey && (
+                      <motion.div
+                        layoutId="activeTab"
+                        className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary rounded-full"
+                        initial={false}
+                        transition={{
+                          type: "spring",
+                          stiffness: 500,
+                          damping: 30,
+                        }}
+                      />
+                    )}
+                  </motion.button>
+                );
+              })}
             </div>
 
             {/* Right side actions */}
@@ -191,7 +194,7 @@ const Navigation = () => {
                 transition={{ delay: index * 0.1, duration: 0.3 }}
                 onClick={() => scrollToSection(item.href)}
                 className={`block w-full text-left px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                  activeSection === item.href.slice(1)
+                  activeSection === item.href.replace(/^\/?#/, "")
                     ? "bg-primary/20 text-primary"
                     : "text-muted-foreground hover:text-primary hover:bg-background/50"
                 }`}

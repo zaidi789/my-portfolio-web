@@ -7,9 +7,13 @@ import dynamic from "next/dynamic";
 import Image from "next/image";
 
 // Import real data from constants
+import Link from "next/link";
 import {
+  profile,
   stats,
   experiences,
+  education,
+  services,
   projects,
   skillsData,
   categories,
@@ -71,8 +75,8 @@ export default function PortfolioPage() {
       <main className="relative min-h-screen overflow-x-hidden">
         {/* Hero Section */}
         <section
-          id="hero"
-          className="relative min-h-screen flex items-center justify-center overflow-hidden"
+          id="home"
+          className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20"
         >
           {/* Custom Cursor - Only in Hero Section */}
           <div className="absolute inset-0 pointer-events-none z-50">
@@ -101,12 +105,12 @@ export default function PortfolioPage() {
                 {/* Greeting */}
                 <BlurFade delay={0.2}>
                   <div className="space-y-2">
-                    <p className="text-lg text-muted-foreground font-medium">
-                      👋 Hello, I&apos;m
+                    <p className="text-xs sm:text-sm uppercase tracking-widest text-primary font-semibold">
+                      {profile.hero.eyebrow}
                     </p>
                     <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight">
                       <AnimatedShinyText className="inline-block">
-                        Zaid Rafiq
+                        {profile.name}
                       </AnimatedShinyText>
                     </h1>
                   </div>
@@ -151,7 +155,7 @@ export default function PortfolioPage() {
                       as="h2"
                       className="text-2xl md:text-3xl lg:text-4xl font-semibold text-primary"
                     >
-                      Senior Mobile Application Developer
+                      Senior React Native Engineer
                     </HyperText>
 
                     {/* Terminal Description */}
@@ -164,11 +168,7 @@ export default function PortfolioPage() {
                             profile.txt
                           </div>
                           <div className="text-muted-foreground leading-relaxed whitespace-pre-wrap wrap-break-word">
-                            Senior mobile application developer with 4+ years
-                            of production React Native experience across iOS
-                            and Android. I build scalable apps, multi-role
-                            mobile ecosystems, and store-ready experiences for
-                            real users.
+                            {profile.hero.description}
                           </div>
                           <div className="mt-2">
                             <span className="text-green-500">$</span>{" "}
@@ -192,22 +192,9 @@ export default function PortfolioPage() {
                       }}
                     >
                       <span className="flex items-center gap-2">
-                        View Projects <ArrowRight className="w-4 h-4" />
+                        {profile.hero.primaryCta} <ArrowRight className="w-4 h-4" />
                       </span>
                     </ShimmerButton>
-
-                    <Button
-                      variant="outline"
-                      size="lg"
-                      onClick={() => {
-                        document
-                          .getElementById("contact")
-                          ?.scrollIntoView({ behavior: "smooth" });
-                      }}
-                      className="border-2"
-                    >
-                      Get In Touch
-                    </Button>
 
                     <Button
                       variant="outline"
@@ -216,13 +203,41 @@ export default function PortfolioPage() {
                       className="border-2 border-primary/50 hover:border-primary"
                     >
                       <a
-                        href="/Zaid_Resume.pdf"
+                        href={profile.publicLinks.portfolioPdf}
+                        download="Zaid_Rafiq_Portfolio.pdf"
+                        className="flex items-center gap-2"
+                      >
+                        <FileText className="w-4 h-4" />
+                        {profile.hero.secondaryCta}
+                      </a>
+                    </Button>
+
+                    <Button
+                      variant="outline"
+                      size="lg"
+                      asChild
+                      className="border-2"
+                    >
+                      <a
+                        href={profile.publicLinks.resumePdf}
                         download="Zaid_Rafiq_Resume.pdf"
                         className="flex items-center gap-2"
                       >
                         <FileText className="w-4 h-4" />
-                        Download Resume
+                        Resume
                       </a>
+                    </Button>
+
+                    <Button
+                      variant="ghost"
+                      size="lg"
+                      onClick={() => {
+                        document
+                          .getElementById("contact")
+                          ?.scrollIntoView({ behavior: "smooth" });
+                      }}
+                    >
+                      Get In Touch
                     </Button>
                   </div>
                 </BlurFade>
@@ -273,10 +288,10 @@ export default function PortfolioPage() {
                       )
                         .filter((skill: any) =>
                           [
-                            "React",
-                            "Node.js",
+                            "React Native",
                             "TypeScript",
-                            "PostgreSQL",
+                            "Next.js",
+                            "Firebase",
                           ].includes(skill.name)
                         )
                         .map((skill: any, idx: number) => (
@@ -310,12 +325,12 @@ export default function PortfolioPage() {
                       )
                         .filter((skill: any) =>
                           [
-                            "JavaScript",
-                            "Docker",
-                            "MongoDB",
+                            "JavaScript (ES6+)",
+                            "Supabase",
                             "Expo",
-                            "Kubernetes",
-                            "Express.js",
+                            "Redux Toolkit",
+                            "GraphQL",
+                            "Realm",
                           ].includes(skill.name)
                         )
                         .map((skill: any, idx: number) => (
@@ -350,9 +365,9 @@ export default function PortfolioPage() {
                           [
                             "Git",
                             "GitHub",
-                            "Firebase",
-                            "Redis",
-                            "AWS",
+                            "CI/CD",
+                            "Vercel",
+                            "Xcode",
                           ].includes(skill.name)
                         )
                         .map((skill: any, idx: number) => (
@@ -502,24 +517,28 @@ export default function PortfolioPage() {
             </div>
 
             <DraggableCardContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 max-w-[1600px] mx-auto px-4">
-              {projects.slice(0, 6).map((project: any, idx: number) => (
-                <ProjectCard
-                  key={idx}
-                  project={project}
-                  index={idx}
-                  delay={0.3 + idx * 0.1}
-                />
-              ))}
+              {projects
+                .filter((p) => p.featured)
+                .sort((a, b) => a.priority - b.priority)
+                .slice(0, 6)
+                .map((project, idx) => (
+                  <ProjectCard
+                    key={project.slug}
+                    project={project}
+                    index={idx}
+                    delay={0.1 + idx * 0.08}
+                  />
+                ))}
             </DraggableCardContainer>
 
             {/* View All Projects Button */}
-            <BlurFade delay={0.7} inView>
+            <BlurFade delay={0.5} inView>
               <div className="flex justify-center mt-12">
-                <a href="/projects">
+                <Link href="/projects">
                   <InteractiveHoverButton className="text-base">
-                    View All Projects
+                    View All Projects ({projects.length})
                   </InteractiveHoverButton>
-                </a>
+                </Link>
               </div>
             </BlurFade>
           </div>
@@ -589,6 +608,58 @@ export default function PortfolioPage() {
                   </VerticalTimelineElement>
                 ))}
               </VerticalTimeline>
+            </div>
+
+            {/* Education & Services */}
+            <div className="max-w-[1400px] mx-auto mt-20 grid lg:grid-cols-2 gap-8 px-4">
+              <div className="rounded-2xl border border-border/60 bg-card/70 p-6 md:p-8 space-y-6">
+                <div>
+                  <h3 className="text-2xl font-bold mb-1">Education</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Academic foundation in computer science.
+                  </p>
+                </div>
+                <div className="space-y-4">
+                  {education.map((edu) => (
+                    <div
+                      key={edu.degree}
+                      className="p-4 rounded-xl border border-border/50 bg-background/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+                    >
+                      <div>
+                        <h4 className="font-semibold">{edu.degree}</h4>
+                        <p className="text-sm text-muted-foreground">
+                          {edu.institution}
+                        </p>
+                      </div>
+                      <span className="text-xs font-mono text-primary shrink-0">
+                        {edu.period}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="rounded-2xl border border-border/60 bg-card/70 p-6 md:p-8 space-y-6">
+                <div>
+                  <h3 className="text-2xl font-bold mb-1">How I Can Contribute</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Core engineering services from architecture to store release.
+                  </p>
+                </div>
+                <div className="grid sm:grid-cols-2 gap-4">
+                  {services.map((service) => (
+                    <div
+                      key={service.title}
+                      className="p-4 rounded-xl border border-border/50 bg-background/50 space-y-1.5"
+                    >
+                      <h4 className="font-semibold text-sm">{service.title}</h4>
+                      <p className="text-xs text-muted-foreground leading-relaxed">
+                        {service.description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </section>
