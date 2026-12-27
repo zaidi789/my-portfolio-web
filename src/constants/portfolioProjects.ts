@@ -180,6 +180,11 @@ export const portfolioProjects: PortfolioProject[] = [
     },
     links: [
       {
+        label: "Website",
+        url: "https://evdrop.site/",
+        kind: "website",
+      },
+      {
         label: "Google Play",
         url: "https://play.google.com/store/apps/details?id=com.fds.evdrop.app",
         kind: "android",
@@ -311,6 +316,11 @@ export const portfolioProjects: PortfolioProject[] = [
     },
     links: [
       {
+        label: "Website",
+        url: "https://janahai.site/",
+        kind: "website",
+      },
+      {
         label: "Google Play",
         url: "https://play.google.com/store/apps/details?id=com.janahai.mobile",
         kind: "android",
@@ -378,7 +388,7 @@ export const portfolioProjects: PortfolioProject[] = [
     aliases: ["Hum Rahi", "HumRahi Matrimonial", "Hamsafar", "Hamsafar — Matchmaking platform"],
     domainCategory: "Consumer & Marketplace",
     category: "mobile",
-    platforms: ["Android"],
+    platforms: ["iOS", "Android"],
     featured: true,
     priority: 3,
     tagline: "Verified matrimonial and matchmaking experience.",
@@ -387,7 +397,7 @@ export const portfolioProjects: PortfolioProject[] = [
     description:
       "Consumer matrimonial platform designed around secure user matching, profiles and subscriptions.",
     image: "/images/projects/humrahi/01-humrahi-main-cover.webp",
-    type: "Android · Verified Matchmaking",
+    type: "iOS & Android · Verified Matchmaking",
     icon: Smartphone,
     technologies: ["Matchmaking", "Consumer", "Subscriptions"],
     confirmedTechnologies: [],
@@ -500,7 +510,7 @@ export const portfolioProjects: PortfolioProject[] = [
     github: "",
     demo: "https://play.google.com/store/apps/details?id=com.fds.humrahi.app",
     role: "End-to-end launch lead",
-    duration: "Live on Google Play",
+    duration: "Live on iOS & Android",
   },
   {
     id: "neighborhold",
@@ -590,6 +600,11 @@ export const portfolioProjects: PortfolioProject[] = [
         "Engineered NeighborHold and NeighborHolder as a dual-app parcel holding and earning ecosystem connecting users and hosts.",
     },
     links: [
+      {
+        label: "Website",
+        url: "https://neighborhold.us/",
+        kind: "website",
+      },
       {
         label: "Customer Android",
         url: "https://play.google.com/store/apps/details?id=com.fds.neighborhold.mobile.app",
@@ -1183,6 +1198,11 @@ export const portfolioProjects: PortfolioProject[] = [
       description: null,
     },
     links: [
+      {
+        label: "Website",
+        url: "https://foodmood.site/",
+        kind: "website",
+      },
       {
         label: "Google Play",
         url: "https://play.google.com/store/apps/details?id=com.fds.foodnmood.app",
@@ -2130,5 +2150,305 @@ export const portfolioProjects: PortfolioProject[] = [
     role: "React Native developer",
     duration: "5 months",
     retainedFromExisting: true,
+  },
+  {
+    id: "portionhunt",
+    slug: "portionhunt",
+    title: "PortionHunt",
+    aliases: ["Portion Hunt", "PortionHunt Rental Marketplace"],
+    domainCategory: "Consumer & Marketplace",
+    category: "mobile",
+    platforms: ["iOS", "Android", "Web"],
+    featured: true,
+    priority: 6,
+    tagline:
+      "Geospatial rental marketplace powered by React Native, Next.js, and PostGIS.",
+    shortDescription:
+      "Location-aware rental discovery and listing platform built with React Native, Next.js, and PostgreSQL/PostGIS spatial queries.",
+    description:
+      "Location-aware rental discovery and listing platform built with React Native, Next.js, and PostgreSQL/PostGIS spatial queries.",
+    image: "/placeholder.svg",
+    type: "iOS, Android & Web · Rental Marketplace",
+    icon: Globe,
+    technologies: ["React Native", "Next.js", "PostgreSQL", "PostGIS"],
+    confirmedTechnologies: ["React Native", "Next.js", "PostgreSQL", "PostGIS"],
+    features: [
+      "Geospatial search",
+      "Property & portion listings",
+      "Cross-platform discovery",
+      "Real-time availability",
+    ],
+    featureDetails: [
+      {
+        title: "Geospatial search",
+        description:
+          "Radius and boundary-based property discovery backed by PostGIS spatial indexing.",
+      },
+      {
+        title: "Property & portion listings",
+        description:
+          "Structured listing creation, media uploads, and transparent pricing filters.",
+      },
+      {
+        title: "Cross-platform discovery",
+        description:
+          "Unified experience across React Native mobile apps and the Next.js web platform.",
+      },
+      {
+        title: "Real-time availability",
+        description:
+          "Synchronized listing status and direct inquiry workflows between seekers and hosts.",
+      },
+    ],
+    userJourney: [
+      "Search by location or map radius",
+      "Filter by budget and portion type",
+      "Inspect listing details",
+      "Connect with host",
+    ],
+    caseStudy: {
+      problem:
+        "Renters looking for shared or independent portions need fast, accurate location-based filtering without sifting through stale or unverified listings.",
+      solution:
+        "A full-stack rental marketplace combining a React Native mobile client, Next.js web storefront, and PostGIS-powered geospatial search.",
+      engineeringFocus:
+        "Full-stack mobile & web engineering: PostGIS geospatial queries, responsive Next.js web experience, and React Native cross-platform delivery.",
+      engineeringConsiderations: [
+        "Optimize spatial bounding-box and radius queries with PostGIS indexes.",
+        "Keep listing schemas consistent across mobile and web clients.",
+        "Ensure fast image loading and graceful offline/empty states.",
+      ],
+    },
+    contribution: {
+      evidence: "portfolio-listed",
+      role: "Full Stack Mobile & Web Developer",
+      description: null,
+    },
+    links: [
+      {
+        label: "Website",
+        url: "https://portionhunt.online/",
+        kind: "website",
+      },
+    ],
+    applications: [],
+    accent: "#0D9488",
+    tags: ["Marketplace", "PostGIS", "Next.js", "React Native"],
+    cover: {
+      src: "/placeholder.svg",
+      alt: "PortionHunt rental marketplace preview",
+      caption: "Live web platform at portionhunt.online — mobile screenshots pending upload.",
+      kind: "editorial-title-card",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [],
+    seo: {
+      title: "PortionHunt | Zaid Rafiq – Project Portfolio",
+      description:
+        "Geospatial rental marketplace built with React Native, Next.js, and PostGIS.",
+    },
+    github: "",
+    demo: "https://portionhunt.online/",
+    role: "Full Stack Mobile & Web Developer",
+    duration: "Live product",
+  },
+  {
+    id: "mumly",
+    slug: "mumly",
+    title: "Mumly",
+    aliases: ["Mumly App", "mumly.online"],
+    domainCategory: "Consumer & Marketplace",
+    category: "mobile",
+    platforms: ["iOS", "Android", "Web"],
+    featured: true,
+    priority: 7,
+    tagline: "Connected consumer platform built for modern mobile and web experiences.",
+    shortDescription:
+      "Production consumer platform with a live web presence at mumly.online and cross-platform mobile workflows.",
+    description:
+      "Production consumer platform with a live web presence at mumly.online and cross-platform mobile workflows.",
+    image: "/placeholder.svg",
+    type: "iOS, Android & Web · Consumer Platform",
+    icon: Smartphone,
+    technologies: ["React Native", "TypeScript", "Next.js"],
+    confirmedTechnologies: ["React Native", "TypeScript"],
+    features: [
+      "Consumer onboarding",
+      "Cross-platform access",
+      "Real-time updates",
+      "Live web presence",
+    ],
+    featureDetails: [
+      {
+        title: "Consumer onboarding",
+        description: "Streamlined account setup and guided mobile-first UX.",
+      },
+      {
+        title: "Cross-platform access",
+        description: "Consistent experience across mobile and web touchpoints.",
+      },
+      {
+        title: "Real-time updates",
+        description: "Responsive notifications and synchronized user state.",
+      },
+      {
+        title: "Live web presence",
+        description: "Public landing and product portal at mumly.online.",
+      },
+    ],
+    userJourney: [
+      "Discover platform on web or mobile",
+      "Create profile",
+      "Engage with core workflows",
+      "Receive real-time updates",
+    ],
+    caseStudy: {
+      problem:
+        "Users expect seamless continuity between web discovery and everyday mobile usage.",
+      solution:
+        "A cohesive consumer platform pairing a live web portal with cross-platform React Native experiences.",
+      engineeringFocus:
+        "Cross-platform React Native and TypeScript engineering focused on reliability, clean UI architecture, and production delivery.",
+      engineeringConsiderations: [
+        "Maintain consistent state and deep linking between web and mobile.",
+        "Keep onboarding friction low across device sizes.",
+        "Monitor production stability and release health.",
+      ],
+    },
+    contribution: {
+      evidence: "portfolio-listed",
+      role: "Senior React Native Developer",
+      description: null,
+    },
+    links: [
+      {
+        label: "Website",
+        url: "https://mumly.online/",
+        kind: "website",
+      },
+    ],
+    applications: [],
+    accent: "#7C3AED",
+    tags: ["Consumer", "React Native", "Web"],
+    cover: {
+      src: "/placeholder.svg",
+      alt: "Mumly platform preview",
+      caption: "Live platform at mumly.online — product screenshots pending upload.",
+      kind: "editorial-title-card",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [],
+    seo: {
+      title: "Mumly | Zaid Rafiq – Project Portfolio",
+      description:
+        "Connected consumer mobile and web platform. Selected software engineering project by Zaid Rafiq.",
+    },
+    github: "",
+    demo: "https://mumly.online/",
+    role: "Senior React Native Developer",
+    duration: "Live product",
+  },
+  {
+    id: "block-puzzle-pop",
+    slug: "block-puzzle-pop",
+    title: "Block Puzzle Pop",
+    aliases: ["Block Puzzle Pop!", "com.twt.block.puzzle.pop"],
+    domainCategory: "Mobile Gaming",
+    category: "mobile",
+    platforms: ["Android"],
+    featured: true,
+    priority: 8,
+    tagline: "Fast-paced block puzzle mobile game with AdMob monetization.",
+    shortDescription:
+      "Casual Android puzzle game built for smooth touch interactions, score progression, and integrated Google AdMob monetization.",
+    description:
+      "Casual Android puzzle game built for smooth touch interactions, score progression, and integrated Google AdMob monetization.",
+    image: "/placeholder.svg",
+    type: "Android · Casual Puzzle Game",
+    icon: Gamepad2,
+    technologies: ["React Native", "AdMob", "Android"],
+    confirmedTechnologies: ["AdMob", "Android"],
+    features: [
+      "Grid puzzle mechanics",
+      "Smooth touch & drag",
+      "Score & combo progression",
+      "AdMob integration",
+    ],
+    featureDetails: [
+      {
+        title: "Grid puzzle mechanics",
+        description:
+          "Classic block placement and line-clearing gameplay tuned for quick sessions.",
+      },
+      {
+        title: "Smooth touch & drag",
+        description:
+          "Responsive gesture handling and visual feedback at 60fps.",
+      },
+      {
+        title: "Score & combo progression",
+        description:
+          "High-score tracking and streak bonuses to drive replayability.",
+      },
+      {
+        title: "AdMob integration",
+        description:
+          "Non-intrusive banner, interstitial, and rewarded ad placements.",
+      },
+    ],
+    userJourney: [
+      "Launch game session",
+      "Drag and place blocks on grid",
+      "Clear rows and columns for combos",
+      "Track high scores and continue",
+    ],
+    caseStudy: {
+      problem:
+        "Casual puzzle games require zero-lag touch responsiveness and balanced ad monetization that never disrupts active gameplay.",
+      solution:
+        "A lightweight Android puzzle game with responsive gesture controls, instant session restarts, and Google AdMob integration.",
+      engineeringFocus:
+        "Mobile game UX, gesture responsiveness, local score persistence, and Google Play release with AdMob.",
+      engineeringConsiderations: [
+        "Preload AdMob placements to avoid frame drops during transitions.",
+        "Keep touch hitboxes forgiving for one-handed play.",
+        "Persist game state across app backgrounding.",
+      ],
+    },
+    contribution: {
+      evidence: "portfolio-listed",
+      role: "Mobile Application Developer",
+      description: null,
+    },
+    links: [
+      {
+        label: "Google Play",
+        url: "https://play.google.com/store/apps/details?id=com.twt.block.puzzle.pop",
+        kind: "android",
+      },
+    ],
+    applications: [],
+    accent: "#F59E0B",
+    tags: ["Mobile Game", "AdMob", "Puzzle"],
+    cover: {
+      src: "/placeholder.svg",
+      alt: "Block Puzzle Pop Android game preview",
+      caption: "Live on Google Play — store screenshots pending upload.",
+      kind: "editorial-title-card",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [],
+    seo: {
+      title: "Block Puzzle Pop | Zaid Rafiq – Project Portfolio",
+      description:
+        "Casual Android block puzzle game with Google AdMob integration. Live on Google Play.",
+    },
+    github: "",
+    demo: "https://play.google.com/store/apps/details?id=com.twt.block.puzzle.pop",
+    role: "Mobile Application Developer",
+    duration: "Live on Google Play",
   },
 ];

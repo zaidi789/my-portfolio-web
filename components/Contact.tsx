@@ -162,8 +162,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "zaidrafiq11@gmail.com",
-      href: "mailto:zaidrafiq11@gmail.com",
+      value: "zaid.rafiq.dev@gmail.com",
+      href: "mailto:zaid.rafiq.dev@gmail.com",
     },
     {
       icon: Phone,
@@ -183,7 +183,7 @@ const Contact = () => {
     {
       icon: Github,
       label: "GitHub",
-      href: "#",
+      href: "https://github.com/zaidrafiq01",
       color: "hover:text-foreground",
     },
     {

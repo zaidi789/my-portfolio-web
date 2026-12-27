@@ -38,8 +38,14 @@ const Footer = () => {
     },
     {
       kind: "lucide",
+      icon: Github,
+      href: "https://github.com/zaidrafiq01",
+      label: "GitHub",
+    },
+    {
+      kind: "lucide",
       icon: Mail,
-      href: "mailto:zaidrafiq11@gmail.com",
+      href: "mailto:zaid.rafiq.dev@gmail.com",
       label: "Email",
     },
     {
@@ -87,7 +93,7 @@ const Footer = () => {
               <div>
                 <h3 className="font-bold text-xl">Zaid Rafiq</h3>
                 <p className="text-sm text-muted-foreground">
-                  Senior mobile application developer
+                  Senior React Native &amp; Full Stack Mobile Developer
                 </p>
               </div>
             </button>
@@ -171,15 +177,34 @@ const Footer = () => {
               <div>
                 <p className="text-sm text-muted-foreground mb-1">Email</p>
                 <a
-                  href="mailto:zaidrafiq11@gmail.com"
+                  href="mailto:zaid.rafiq.dev@gmail.com"
                   className="text-sm hover:text-primary transition-colors"
                 >
-                  zaidrafiq11@gmail.com
+                  zaid.rafiq.dev@gmail.com
                 </a>
               </div>
               <div>
                 <p className="text-sm text-muted-foreground mb-1">Location</p>
                 <p className="text-sm">Lahore, Pakistan</p>
+              </div>
+              <div className="flex flex-wrap gap-3 text-sm">
+                <a
+                  href="https://www.linkedin.com/in/zaid-rafiq-a6132128a/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  LinkedIn
+                </a>
+                <span className="text-border" aria-hidden="true">·</span>
+                <a
+                  href="https://github.com/zaidrafiq01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  GitHub
+                </a>
               </div>
               <div>
                 <Badge variant="secondary" className="glass">

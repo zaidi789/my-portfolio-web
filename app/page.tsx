@@ -155,8 +155,12 @@ export default function PortfolioPage() {
                       as="h2"
                       className="text-2xl md:text-3xl lg:text-4xl font-semibold text-primary"
                     >
-                      Senior React Native Engineer
+                      {profile.hero.title}
                     </HyperText>
+
+                    <p className="text-sm sm:text-base font-medium text-foreground/85 max-w-2xl mx-auto lg:mx-0">
+                      {profile.hero.subhead}
+                    </p>
 
                     {/* Terminal Description */}
                     <div className="max-w-2xl mx-auto lg:mx-0">
@@ -203,28 +207,12 @@ export default function PortfolioPage() {
                       className="border-2 border-primary/50 hover:border-primary"
                     >
                       <a
-                        href={profile.publicLinks.portfolioPdf}
-                        download="Zaid_Rafiq_Portfolio.pdf"
-                        className="flex items-center gap-2"
-                      >
-                        <FileText className="w-4 h-4" />
-                        {profile.hero.secondaryCta}
-                      </a>
-                    </Button>
-
-                    <Button
-                      variant="outline"
-                      size="lg"
-                      asChild
-                      className="border-2"
-                    >
-                      <a
                         href={profile.publicLinks.resumePdf}
                         download="Zaid_Rafiq_Resume.pdf"
                         className="flex items-center gap-2"
                       >
                         <FileText className="w-4 h-4" />
-                        Resume
+                        {profile.hero.secondaryCta}
                       </a>
                     </Button>
 
@@ -290,8 +278,8 @@ export default function PortfolioPage() {
                           [
                             "React Native",
                             "TypeScript",
-                            "Next.js",
-                            "Firebase",
+                            "Node.js",
+                            "NestJS",
                           ].includes(skill.name)
                         )
                         .map((skill: any, idx: number) => (
@@ -325,12 +313,12 @@ export default function PortfolioPage() {
                       )
                         .filter((skill: any) =>
                           [
-                            "JavaScript (ES6+)",
+                            "Next.js",
+                            "PostgreSQL",
                             "Supabase",
                             "Expo",
                             "Redux Toolkit",
                             "GraphQL",
-                            "Realm",
                           ].includes(skill.name)
                         )
                         .map((skill: any, idx: number) => (
@@ -363,8 +351,8 @@ export default function PortfolioPage() {
                       )
                         .filter((skill: any) =>
                           [
-                            "Git",
-                            "GitHub",
+                            "Docker",
+                            "GitHub Actions",
                             "CI/CD",
                             "Vercel",
                             "Xcode",
@@ -410,10 +398,11 @@ export default function PortfolioPage() {
         {/* Skills & Tech Stack Section */}
         <section
           id="skills"
+          aria-labelledby="skills-heading"
           className="relative min-h-screen flex items-center justify-center py-24 px-4 lg:px-8 overflow-hidden bg-secondary/10"
         >
           {/* Scroll-Based Velocity Text */}
-          <div className="hidden lg:block">
+          <div className="hidden lg:block" aria-hidden="true">
             <ScrollVelocityRow
               baseVelocity={-0.5}
               className="absolute top-0 left-0 right-0 mb-16"
@@ -425,10 +414,23 @@ export default function PortfolioPage() {
           </div>
 
           <div className="w-full relative z-10 px-4 lg:px-8 pt-16">
-            <div className="text-center mb-16 block lg:hidden">
-              <AnimatedShinyText className="text-4xl md:text-5xl font-bold text-center mb-16">
+            <h2
+              id="skills-heading"
+              className="text-center mb-8 block lg:sr-only"
+            >
+              <AnimatedShinyText className="text-4xl md:text-5xl font-bold text-center">
                 Tech Stack
               </AnimatedShinyText>
+            </h2>
+
+            {/* AI-First Workflow Note */}
+            <div className="max-w-3xl mx-auto mb-10 text-center">
+              <div className="inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-xs sm:text-sm text-foreground/90">
+                <span className="font-semibold text-primary">AI-First Workflow:</span>
+                <span>
+                  Cursor-accelerated prototyping, multi-agent code review, and automated Fastlane / CI-CD release pipelines.
+                </span>
+              </div>
             </div>
 
             {/* Skills by Category - Bento Grid Style */}
@@ -496,9 +498,10 @@ export default function PortfolioPage() {
         {/* Projects Section */}
         <section
           id="projects"
+          aria-labelledby="projects-heading"
           className="relative min-h-screen flex items-center justify-center py-24 px-4 lg:px-8 bg-secondary/20"
         >
-          <div className="hidden lg:block">
+          <div className="hidden lg:block" aria-hidden="true">
             <ScrollVelocityRow
               baseVelocity={-0.5}
               className="absolute top-0 left-0 right-0 mb-16"
@@ -510,17 +513,20 @@ export default function PortfolioPage() {
           </div>
 
           <div className="w-full relative z-10 pt-16">
-            <div className="text-center mb-16 block lg:hidden">
-              <AnimatedShinyText className="text-4xl md:text-5xl font-bold text-center mb-16">
+            <h2
+              id="projects-heading"
+              className="text-center mb-16 block lg:sr-only"
+            >
+              <AnimatedShinyText className="text-4xl md:text-5xl font-bold text-center">
                 Featured Projects
               </AnimatedShinyText>
-            </div>
+            </h2>
 
             <DraggableCardContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 max-w-[1600px] mx-auto px-4">
               {projects
                 .filter((p) => p.featured)
                 .sort((a, b) => a.priority - b.priority)
-                .slice(0, 6)
+                .slice(0, 9)
                 .map((project, idx) => (
                   <ProjectCard
                     key={project.slug}

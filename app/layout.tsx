@@ -17,9 +17,10 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.zaidi.pro"),
-  title: "Zaid Rafiq | Senior React Native Engineer",
+  title:
+    "Zaid Rafiq | Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer",
   description:
-    "Senior React Native Engineer specialising in cross-platform mobile applications, TypeScript, Next.js, multi-app architecture and production delivery. Explore selected product case studies.",
+    "Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer | TypeScript • Node.js • NestJS | iOS & Android. Nearly five years of experience building production iOS, Android, and Next.js platforms.",
   alternates: {
     canonical: "/",
   },
@@ -48,10 +49,15 @@ export const metadata: Metadata = {
   manifest: "/favicon/site.webmanifest",
   keywords: [
     "Zaid Rafiq",
-    "Senior React Native Engineer",
+    "Senior React Native Developer",
+    "Full Stack Mobile Application Developer",
+    "AI-First Engineer",
     "React Native Developer",
     "Mobile Application Developer",
     "TypeScript",
+    "Node.js",
+    "NestJS",
+    "PostgreSQL",
     "Next.js",
     "iOS",
     "Android",
@@ -68,24 +74,26 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://www.zaidi.pro/",
-    title: "Zaid Rafiq | Senior React Native Engineer",
+    title:
+      "Zaid Rafiq | Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer",
     description:
-      "Senior React Native Engineer specialising in cross-platform mobile applications, TypeScript, Next.js, multi-app architecture and production delivery.",
+      "Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer | TypeScript • Node.js • NestJS | iOS & Android.",
     siteName: "Zaid Rafiq Portfolio",
     images: [
       {
         url: "/headshot.jpg",
         width: 1200,
         height: 630,
-        alt: "Zaid Rafiq – Senior React Native Engineer",
+        alt: "Zaid Rafiq – Senior React Native Developer & Full Stack Mobile Application Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zaid Rafiq | Senior React Native Engineer",
+    title:
+      "Zaid Rafiq | Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer",
     description:
-      "Senior React Native Engineer specialising in cross-platform mobile applications, TypeScript, Next.js, multi-app architecture and production delivery.",
+      "Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer | TypeScript • Node.js • NestJS | iOS & Android.",
     images: ["/headshot.jpg"],
   },
 };

@@ -98,9 +98,9 @@ const Navigation = () => {
                 />
               </div>
               <div className="hidden sm:block">
-                <h1 className="font-bold text-lg">Zaid Rafiq</h1>
+                <span className="font-bold text-lg block">Zaid Rafiq</span>
                 <p className="text-xs text-muted-foreground">
-                  Senior mobile application developer
+                  Senior React Native Developer
                 </p>
               </div>
             </motion.div>
@@ -161,6 +161,8 @@ const Navigation = () => {
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className="md:hidden p-2 rounded-lg glass"
                 aria-label="Toggle menu"
+                aria-expanded={isMobileMenuOpen}
+                aria-controls="mobile-navigation-menu"
               >
                 {isMobileMenuOpen ? (
                   <X className="w-5 h-5" />
@@ -174,18 +176,23 @@ const Navigation = () => {
 
         {/* Mobile Menu */}
         <motion.div
+          id="mobile-navigation-menu"
+          aria-hidden={!isMobileMenuOpen}
           initial={{ opacity: 0, height: 0 }}
           animate={{
             opacity: isMobileMenuOpen ? 1 : 0,
             height: isMobileMenuOpen ? "auto" : 0,
           }}
           transition={{ duration: 0.3 }}
-          className="md:hidden overflow-hidden glass-strong border-t border-border/50"
+          className={`md:hidden overflow-hidden glass-strong border-t border-border/50 ${
+            isMobileMenuOpen ? "pointer-events-auto" : "pointer-events-none"
+          }`}
         >
           <div className="px-6 py-4 space-y-4">
             {navItems.map((item, index) => (
               <motion.button
                 key={item.label}
+                tabIndex={isMobileMenuOpen ? 0 : -1}
                 initial={{ opacity: 0, x: -20 }}
                 animate={{
                   opacity: isMobileMenuOpen ? 1 : 0,
@@ -207,6 +214,7 @@ const Navigation = () => {
                 variant="default"
                 size="sm"
                 className="w-full"
+                tabIndex={isMobileMenuOpen ? 0 : -1}
                 onClick={() => scrollToSection("#contact")}
               >
                 Hire Me
