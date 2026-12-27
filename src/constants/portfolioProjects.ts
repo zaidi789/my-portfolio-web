@@ -452,6 +452,11 @@ export const portfolioProjects: PortfolioProject[] = [
     },
     links: [
       {
+        label: "Website",
+        url: "https://humrahi.net/",
+        kind: "website",
+      },
+      {
         label: "Google Play",
         url: "https://play.google.com/store/apps/details?id=com.fds.humrahi.app",
         kind: "android",
@@ -953,6 +958,11 @@ export const portfolioProjects: PortfolioProject[] = [
     },
     links: [
       {
+        label: "Website",
+        url: "https://www.scamsword.com/",
+        kind: "website",
+      },
+      {
         label: "App Store",
         url: "https://apps.apple.com/app/id6760142135",
         kind: "ios",
@@ -1084,6 +1094,11 @@ export const portfolioProjects: PortfolioProject[] = [
       description: null,
     },
     links: [
+      {
+        label: "Website",
+        url: "https://kisko.store/",
+        kind: "website",
+      },
       {
         label: "Google Play",
         url: "https://play.google.com/store/apps/details?id=com.fds.kisko.app",
@@ -2230,6 +2245,11 @@ export const portfolioProjects: PortfolioProject[] = [
         url: "https://portionhunt.online/",
         kind: "website",
       },
+      {
+        label: "Google Play",
+        url: "https://play.google.com/store/apps/details?id=com.portionhunt.mobile&hl=en",
+        kind: "android",
+      },
     ],
     applications: [],
     accent: "#0D9488",
@@ -2477,5 +2497,111 @@ export const portfolioProjects: PortfolioProject[] = [
     demo: "https://play.google.com/store/apps/details?id=com.twt.block.puzzle.pop",
     role: "Mobile Application Developer",
     duration: "Live on Google Play",
+  },
+  {
+    id: "martivo",
+    slug: "martivo",
+    title: "Martivo",
+    aliases: ["martivo.online", "Martivo Commerce"],
+    domainCategory: "Consumer & Marketplace",
+    category: "mobile",
+    platforms: ["iOS", "Android", "Web"],
+    featured: false,
+    priority: 11,
+    tagline: "Modern commerce and marketplace experience across web and mobile.",
+    shortDescription:
+      "Full-stack marketplace and storefront platform at martivo.online with product discovery, cart, and order workflows.",
+    description:
+      "Full-stack marketplace and storefront platform at martivo.online with product discovery, cart, and order workflows.",
+    image: "/images/projects/martivo/01-martivo-cover.svg",
+    type: "iOS, Android & Web · Commerce",
+    icon: Globe,
+    technologies: ["React Native", "Next.js", "TypeScript"],
+    confirmedTechnologies: ["React Native", "Next.js", "TypeScript"],
+    features: [
+      "Product discovery",
+      "Category filtering",
+      "Cart & checkout",
+      "Cross-platform storefront",
+    ],
+    featureDetails: [
+      {
+        title: "Product discovery",
+        description: "Fast catalog browsing and search across curated categories.",
+      },
+      {
+        title: "Category filtering",
+        description: "Structured filters and responsive product grids.",
+      },
+      {
+        title: "Cart & checkout",
+        description: "Streamlined order flow and status tracking.",
+      },
+      {
+        title: "Cross-platform storefront",
+        description: "Live web portal at martivo.online paired with mobile workflows.",
+      },
+    ],
+    userJourney: [
+      "Browse storefront categories",
+      "Inspect product details",
+      "Add items to cart",
+      "Complete checkout",
+    ],
+    caseStudy: {
+      problem:
+        "Modern digital storefronts need fast product browsing and consistent checkout flows across mobile and web.",
+      solution:
+        "A unified commerce platform connecting a responsive web storefront with mobile-ready product and order APIs.",
+      engineeringFocus:
+        "Full-stack web and mobile engineering focused on responsive UI, clean state management, and reliable checkout flows.",
+      engineeringConsiderations: [
+        "Keep cart and inventory state synchronized.",
+        "Optimize catalog image loading and pagination.",
+        "Ensure clear order confirmation and error recovery.",
+      ],
+    },
+    contribution: {
+      evidence: "portfolio-listed",
+      role: "Full Stack Mobile & Web Developer",
+      description: null,
+    },
+    links: [
+      {
+        label: "Website",
+        url: "https://martivo.online/",
+        kind: "website",
+      },
+    ],
+    applications: [],
+    accent: "#10B981",
+    tags: ["Commerce", "Next.js", "React Native"],
+    cover: {
+      src: "/images/projects/martivo/01-martivo-cover.svg",
+      alt: "Martivo commerce platform showcase",
+      caption: "Product showcase visual for Martivo (martivo.online).",
+      kind: "editorial-title-card",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      {
+        src: "/images/projects/martivo/01-martivo-cover.svg",
+        alt: "Martivo commerce platform showcase",
+        caption: "Product showcase visual for Martivo (martivo.online).",
+        kind: "editorial-title-card",
+        width: 1200,
+        height: 675,
+      },
+    ],
+    seo: {
+      title: "Martivo | Zaid Rafiq – Project Portfolio",
+      description:
+        "Modern commerce and marketplace platform at martivo.online. Selected software engineering project by Zaid Rafiq.",
+    },
+    github: "",
+    demo: "https://martivo.online/",
+    role: "Full Stack Mobile & Web Developer",
+    duration: "Live product",
   },
 ];
