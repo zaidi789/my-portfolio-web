@@ -10,9 +10,8 @@ import type { LucideIcon } from "lucide-react";
 import {
   Github,
   Linkedin,
-  Twitter,
+  Facebook,
   Mail,
-  Heart,
   Instagram,
 } from "lucide-react";
 
@@ -41,6 +40,18 @@ const Footer = () => {
       icon: Github,
       href: "https://github.com/zaidrafiq01",
       label: "GitHub",
+    },
+    {
+      kind: "lucide",
+      icon: Facebook,
+      href: "https://www.facebook.com/zaid.rafiq.568",
+      label: "Facebook",
+    },
+    {
+      kind: "lucide",
+      icon: Instagram,
+      href: "https://www.instagram.com/zaidi789",
+      label: "Instagram",
     },
     {
       kind: "lucide",
@@ -205,10 +216,28 @@ const Footer = () => {
                 >
                   GitHub
                 </a>
+                <span className="text-border" aria-hidden="true">·</span>
+                <a
+                  href="https://www.facebook.com/zaid.rafiq.568"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Facebook
+                </a>
+                <span className="text-border" aria-hidden="true">·</span>
+                <a
+                  href="https://www.instagram.com/zaidi789"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Instagram
+                </a>
               </div>
               <div>
                 <Badge variant="secondary" className="glass">
-                  <div className="w-2 h-2 bg-accent-subtle rounded-full mr-2 animate-pulse" />
+                  <div className="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-pulse" />
                   Available for hire
                 </Badge>
               </div>

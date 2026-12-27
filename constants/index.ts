@@ -26,6 +26,8 @@ export const profile = {
     website: "https://www.zaidi.pro/",
     linkedin: "https://www.linkedin.com/in/zaid-rafiq-a6132128a/",
     github: "https://github.com/zaidrafiq01",
+    facebook: "https://www.facebook.com/zaid.rafiq.568",
+    instagram: "https://www.instagram.com/zaidi789",
     portfolioPdf: "/downloads/zaid-rafiq-portfolio.pdf",
     resumePdf: "/Zaid_Rafiq_Resume.pdf",
   },

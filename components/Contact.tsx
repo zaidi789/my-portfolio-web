@@ -19,6 +19,7 @@ import {
   Send,
   Github,
   Linkedin,
+  Facebook,
   Instagram,
   Loader2,
 } from "lucide-react";
@@ -193,10 +194,16 @@ const Contact = () => {
       color: "hover:text-blue-400",
     },
     {
+      icon: Facebook,
+      label: "Facebook",
+      href: "https://www.facebook.com/zaid.rafiq.568",
+      color: "hover:text-blue-500",
+    },
+    {
       icon: Instagram,
       label: "Instagram",
-      href: "https://www.instagram.com/majestic.kashif/",
-      color: "hover:text-blue-400",
+      href: "https://www.instagram.com/zaidi789",
+      color: "hover:text-pink-400",
     },
   ];
 
@@ -409,8 +416,8 @@ const Contact = () => {
               </Formik>
 
               {/* Additional Info */}
-              <div className="mt-8 pt-6 border-t border-border/50">
-                <div className="flex flex-wrap gap-2 mb-4">
+              <div className="mt-8 pt-6 border-t border-border/50 space-y-4">
+                <div className="flex flex-wrap gap-2">
                   <Badge variant="secondary">
                     Usually responds within 24 hours
                   </Badge>
@@ -421,6 +428,21 @@ const Contact = () => {
                   hear about your ideas. Whether you need a complete solution or
                   just want to bounce ideas around, I'm here to help.
                 </p>
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  {socialLinks.map((social) => (
+                    <a
+                      key={social.label}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={social.label}
+                      className={`inline-flex items-center gap-1.5 rounded-lg border border-border/60 bg-background/50 px-3 py-1.5 text-xs font-medium text-muted-foreground transition-colors ${social.color}`}
+                    >
+                      <social.icon className="w-3.5 h-3.5" />
+                      {social.label}
+                    </a>
+                  ))}
+                </div>
               </div>
             </Card>
           </motion.div>
@@ -430,7 +452,7 @@ const Contact = () => {
             initial={{ opacity: 0, x: 30 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="relative h-full min-h-[500px] flex items-center justify-center"
+            className="relative h-full min-h-[320px] sm:min-h-[420px] lg:min-h-[500px] flex items-center justify-center"
           >
             <Globe />
           </motion.div>

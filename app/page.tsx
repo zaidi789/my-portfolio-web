@@ -67,8 +67,8 @@ export default function PortfolioPage() {
         refresh={false}
       />
 
-      {/* Theme Toggle - Fixed Position */}
-      <div className="fixed top-6 right-6 z-50">
+      {/* Theme Toggle - Fixed Position (collision-free across all breakpoints) */}
+      <div className="fixed bottom-6 left-6 z-50">
         <AnimatedThemeToggler />
       </div>
 
@@ -76,7 +76,7 @@ export default function PortfolioPage() {
         {/* Hero Section */}
         <section
           id="home"
-          className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20"
+          className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 pb-12 lg:pt-20 lg:pb-0"
         >
           {/* Custom Cursor - Only in Hero Section */}
           <div className="absolute inset-0 pointer-events-none z-50">
@@ -271,10 +271,11 @@ export default function PortfolioPage() {
                 initial={{ opacity: 0, x: 50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="flex items-center justify-center"
+                className="flex items-center justify-center overflow-hidden sm:overflow-visible"
               >
                 <BlurFade delay={0.4} inView>
-                  <div className="relative w-full max-w-[600px] h-[600px] flex items-center justify-center">
+                  <div className="relative w-full max-w-[600px] h-[340px] sm:h-[460px] lg:h-[600px] flex items-center justify-center">
+                    <div className="relative w-[600px] h-[600px] shrink-0 flex items-center justify-center scale-[0.56] sm:scale-[0.76] lg:scale-100 origin-center">
                     {/* Glow Effect */}
                     <div className="absolute inset-0 bg-primary/20 blur-[150px] rounded-full" />
 
@@ -393,6 +394,7 @@ export default function PortfolioPage() {
                     {/* Decorative Elements */}
                     <div className="absolute -top-12 -right-12 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl -z-10" />
                     <div className="absolute -bottom-12 -left-12 w-[500px] h-[500px] bg-accent/10 rounded-full blur-3xl -z-10" />
+                    </div>
                   </div>
                 </BlurFade>
               </motion.div>
@@ -450,7 +452,7 @@ export default function PortfolioPage() {
             </div>
 
             {/* Skills by Category - Bento Grid Style */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-[1600px] mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 sm:gap-6 max-w-[1600px] mx-auto">
               {categories.map((category: string, categoryIdx: number) => {
                 const categorySkills = skillsData.filter(
                   (skill: any) => skill.category === category
@@ -463,17 +465,17 @@ export default function PortfolioPage() {
                     delay={0.3 + categoryIdx * 0.1}
                     inView
                   >
-                    <MagicCard className="p-8 rounded-2xl h-full">
+                    <MagicCard className="p-5 sm:p-6 xl:p-7 rounded-2xl h-full">
                       {/* Category Title */}
-                      <div className="mb-6">
-                        <h3 className="text-xl font-semibold mb-2">
+                      <div className="mb-5 sm:mb-6">
+                        <h3 className="text-lg sm:text-xl font-semibold mb-2">
                           {category}
                         </h3>
                         <div className="h-0.5 w-12 bg-primary rounded-full" />
                       </div>
 
-                      {/* Skills Grid - More rows, fewer columns */}
-                      <div className="grid grid-cols-3 gap-4">
+                      {/* Skills Grid */}
+                      <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
                         {categorySkills.map((skill: any, idx: number) => (
                           <motion.div
                             key={idx}
@@ -582,7 +584,7 @@ export default function PortfolioPage() {
               </div>
             </BlurFade>
 
-            <div className="max-w-[1600px] mx-auto space-y-8">
+            <div className="max-w-[1600px] mx-auto px-1 sm:px-4 space-y-8">
               <VerticalTimeline>
                 {experiences.map((exp: any, index: number) => (
                   <VerticalTimelineElement
@@ -605,9 +607,6 @@ export default function PortfolioPage() {
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
-                      width: "40px",
-                      height: "40px",
-                      left: "calc(50% + 18px)",
                     }}
                     icon={
                       <Image
