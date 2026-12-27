@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1026"/>
+      <stop offset="55%" stop-color="#151B3B"/>
+      <stop offset="100%" stop-color="#27193D"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.72" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.25" cy="0.3" r="0.4">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="phoneBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+
+  <!-- Left Editorial Copy -->
+  <g transform="translate(88, 130)">
+    <rect width="198" height="36" rx="18" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="99" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FBBF24" letter-spacing="1.2">ANDROID · GOOGLE PLAY</text>
+
+    <text x="0" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Block Puzzle</text>
+    <text x="0" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#FBBF24" letter-spacing="-1">Pop!</text>
+
+    <text x="0" y="226" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#CBD5E1">60fps touch-and-drag block placement, combo</text>
+    <text x="0" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#CBD5E1">streaks, and balanced AdMob monetization.</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 300)">
+      <rect width="142" height="40" rx="10" fill="#1E293B" stroke="#334155"/>
+      <text x="71" y="25" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">8×8 Grid Engine</text>
+
+      <rect x="156" width="136" height="40" rx="10" fill="#1E293B" stroke="#334155"/>
+      <text x="224" y="25" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">Combo Streaks</text>
+
+      <rect x="306" width="130" height="40" rx="10" fill="#1E293B" stroke="#334155"/>
+      <text x="371" y="25" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">Google AdMob</text>
+    </g>
+  </g>
+
+  <!-- Right Phone Mockup -->
+  <g transform="translate(715, 58)">
+    <rect width="340" height="560" rx="42" fill="#0F172A" stroke="url(#phoneBorder)" stroke-width="5"/>
+    <rect x="14" y="14" width="312" height="532" rx="32" fill="#0B1120"/>
+    <!-- Notch -->
+    <rect x="115" y="22" width="110" height="22" rx="11" fill="#020617"/>
+
+    <!-- Score HUD -->
+    <g transform="translate(34, 62)">
+      <rect width="128" height="58" rx="14" fill="#1E293B"/>
+      <text x="64" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#94A3B8">SCORE</text>
+      <text x="64" y="46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">14,820</text>
+
+      <rect x="144" width="128" height="58" rx="14" fill="#1E293B"/>
+      <text x="208" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FBBF24">BEST</text>
+      <text x="208" y="46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FBBF24">28,450</text>
+    </g>
+
+    <!-- 8x8 Puzzle Board -->
+    <g transform="translate(34, 140)">
+      <rect width="272" height="272" rx="16" fill="#131C31" stroke="#283548" stroke-width="2"/>
+      <!-- Grid background cells -->
+      <g transform="translate(12, 12)">
+        <!-- Row 0 -->
+        <rect x="0" y="0" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="31" y="0" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="62" y="0" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="93" y="0" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="124" y="0" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="155" y="0" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="186" y="0" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="217" y="0" width="28" height="28" rx="6" fill="#1E293B"/>
+
+        <!-- Row 1 -->
+        <rect x="0" y="31" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="31" y="31" width="28" height="28" rx="6" fill="#A855F7"/>
+        <rect x="62" y="31" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="93" y="31" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="124" y="31" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="155" y="31" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="186" y="31" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="217" y="31" width="28" height="28" rx="6" fill="#1E293B"/>
+
+        <!-- Row 2 -->
+        <rect x="0" y="62" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="31" y="62" width="28" height="28" rx="6" fill="#A855F7"/>
+        <rect x="62" y="62" width="28" height="28" rx="6" fill="#A855F7"/>
+        <rect x="93" y="62" width="28" height="28" rx="6" fill="#FBBF24"/>
+        <rect x="124" y="62" width="28" height="28" rx="6" fill="#FBBF24"/>
+        <rect x="155" y="62" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="186" y="62" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="217" y="62" width="28" height="28" rx="6" fill="#1E293B"/>
+
+        <!-- Row 3 (Highlighted Combo Line) -->
+        <rect x="0" y="93" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="31" y="93" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="62" y="93" width="28" height="28" rx="6" fill="#FBBF24"/>
+        <rect x="93" y="93" width="28" height="28" rx="6" fill="#FBBF24"/>
+        <rect x="124" y="93" width="28" height="28" rx="6" fill="#F59E0B"/>
+        <rect x="155" y="93" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="186" y="93" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="217" y="93" width="28" height="28" rx="6" fill="#38BDF8"/>
+
+        <!-- Row 4 -->
+        <rect x="0" y="124" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="31" y="124" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="62" y="124" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="93" y="124" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="124" y="124" width="28" height="28" rx="6" fill="#F59E0B"/>
+        <rect x="155" y="124" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="186" y="124" width="28" height="28" rx="6" fill="#A855F7"/>
+        <rect x="217" y="124" width="28" height="28" rx="6" fill="#A855F7"/>
+
+        <!-- Row 5 -->
+        <rect x="0" y="155" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="31" y="155" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="62" y="155" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="93" y="155" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="124" y="155" width="28" height="28" rx="6" fill="#F59E0B"/>
+        <rect x="155" y="155" width="28" height="28" rx="6" fill="#F59E0B"/>
+        <rect x="186" y="155" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="217" y="155" width="28" height="28" rx="6" fill="#A855F7"/>
+
+        <!-- Row 6 -->
+        <rect x="0" y="186" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="31" y="186" width="28" height="28" rx="6" fill="#F43F5E"/>
+        <rect x="62" y="186" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="93" y="186" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="124" y="186" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="155" y="186" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="186" y="186" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="217" y="186" width="28" height="28" rx="6" fill="#1E293B"/>
+
+        <!-- Row 7 -->
+        <rect x="0" y="217" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="31" y="217" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="62" y="217" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="93" y="217" width="28" height="28" rx="6" fill="#38BDF8"/>
+        <rect x="124" y="217" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="155" y="217" width="28" height="28" rx="6" fill="#1E293B"/>
+        <rect x="186" y="217" width="28" height="28" rx="6" fill="#10B981"/>
+        <rect x="217" y="217" width="28" height="28" rx="6" fill="#1E293B"/>
+      </g>
+    </g>
+
+    <!-- Tray Pieces -->
+    <g transform="translate(52, 438)">
+      <!-- Piece 1: L-shape -->
+      <rect x="0" y="0" width="20" height="20" rx="4" fill="#FBBF24"/>
+      <rect x="0" y="23" width="20" height="20" rx="4" fill="#FBBF24"/>
+      <rect x="23" y="23" width="20" height="20" rx="4" fill="#FBBF24"/>
+
+      <!-- Piece 2: 2x2 -->
+      <rect x="95" y="0" width="20" height="20" rx="4" fill="#A855F7"/>
+      <rect x="118" y="0" width="20" height="20" rx="4" fill="#A855F7"/>
+      <rect x="95" y="23" width="20" height="20" rx="4" fill="#A855F7"/>
+      <rect x="118" y="23" width="20" height="20" rx="4" fill="#A855F7"/>
+
+      <!-- Piece 3: 3-bar -->
+      <rect x="182" y="12" width="20" height="20" rx="4" fill="#38BDF8"/>
+      <rect x="205" y="12" width="20" height="20" rx="4" fill="#38BDF8"/>
+      <rect x="228" y="12" width="20" height="20" rx="4" fill="#38BDF8"/>
+    </g>
+
+    <!-- Bottom AdMob Banner Placeholder -->
+    <rect x="34" y="502" width="272" height="28" rx="8" fill="#1E293B"/>
+    <text x="170" y="520" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B">ADMOB BANNER</text>
+  </g>
+</svg>

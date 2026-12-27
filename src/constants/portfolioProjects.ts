@@ -2167,7 +2167,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Location-aware rental discovery and listing platform built with React Native, Next.js, and PostgreSQL/PostGIS spatial queries.",
     description:
       "Location-aware rental discovery and listing platform built with React Native, Next.js, and PostgreSQL/PostGIS spatial queries.",
-    image: "/placeholder.svg",
+    image: "/images/projects/portionhunt/01-portionhunt-cover.jpg",
     type: "iOS, Android & Web · Rental Marketplace",
     icon: Globe,
     technologies: ["React Native", "Next.js", "PostgreSQL", "PostGIS"],
@@ -2235,14 +2235,23 @@ export const portfolioProjects: PortfolioProject[] = [
     accent: "#0D9488",
     tags: ["Marketplace", "PostGIS", "Next.js", "React Native"],
     cover: {
-      src: "/placeholder.svg",
-      alt: "PortionHunt rental marketplace preview",
-      caption: "Live web platform at portionhunt.online — mobile screenshots pending upload.",
-      kind: "editorial-title-card",
-      width: 1200,
-      height: 675,
+      src: "/images/projects/portionhunt/01-portionhunt-cover.jpg",
+      alt: "PortionHunt geospatial rental marketplace mobile and web showcase",
+      caption: "Product showcase visual for PortionHunt (portionhunt.online).",
+      kind: "approved-concept",
+      width: 1376,
+      height: 768,
     },
-    gallery: [],
+    gallery: [
+      {
+        src: "/images/projects/portionhunt/01-portionhunt-cover.jpg",
+        alt: "PortionHunt geospatial rental marketplace mobile and web showcase",
+        caption: "Product showcase visual for PortionHunt (portionhunt.online).",
+        kind: "approved-concept",
+        width: 1376,
+        height: 768,
+      },
+    ],
     seo: {
       title: "PortionHunt | Zaid Rafiq – Project Portfolio",
       description:
@@ -2268,7 +2277,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Production consumer platform with a live web presence at mumly.online and cross-platform mobile workflows.",
     description:
       "Production consumer platform with a live web presence at mumly.online and cross-platform mobile workflows.",
-    image: "/placeholder.svg",
+    image: "/images/projects/mumly/01-mumly-cover.jpg",
     type: "iOS, Android & Web · Consumer Platform",
     icon: Smartphone,
     technologies: ["React Native", "TypeScript", "Next.js"],
@@ -2332,14 +2341,23 @@ export const portfolioProjects: PortfolioProject[] = [
     accent: "#7C3AED",
     tags: ["Consumer", "React Native", "Web"],
     cover: {
-      src: "/placeholder.svg",
-      alt: "Mumly platform preview",
-      caption: "Live platform at mumly.online — product screenshots pending upload.",
-      kind: "editorial-title-card",
-      width: 1200,
-      height: 675,
+      src: "/images/projects/mumly/01-mumly-cover.jpg",
+      alt: "Mumly mobile and web platform showcase",
+      caption: "Product showcase visual for Mumly (mumly.online).",
+      kind: "approved-concept",
+      width: 1376,
+      height: 768,
     },
-    gallery: [],
+    gallery: [
+      {
+        src: "/images/projects/mumly/01-mumly-cover.jpg",
+        alt: "Mumly mobile and web platform showcase",
+        caption: "Product showcase visual for Mumly (mumly.online).",
+        kind: "approved-concept",
+        width: 1376,
+        height: 768,
+      },
+    ],
     seo: {
       title: "Mumly | Zaid Rafiq – Project Portfolio",
       description:
@@ -2365,7 +2383,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Casual Android puzzle game built for smooth touch interactions, score progression, and integrated Google AdMob monetization.",
     description:
       "Casual Android puzzle game built for smooth touch interactions, score progression, and integrated Google AdMob monetization.",
-    image: "/placeholder.svg",
+    image: "/images/projects/block-puzzle-pop/01-block-puzzle-pop-cover.svg",
     type: "Android · Casual Puzzle Game",
     icon: Gamepad2,
     technologies: ["React Native", "AdMob", "Android"],
@@ -2433,14 +2451,23 @@ export const portfolioProjects: PortfolioProject[] = [
     accent: "#F59E0B",
     tags: ["Mobile Game", "AdMob", "Puzzle"],
     cover: {
-      src: "/placeholder.svg",
-      alt: "Block Puzzle Pop Android game preview",
-      caption: "Live on Google Play — store screenshots pending upload.",
+      src: "/images/projects/block-puzzle-pop/01-block-puzzle-pop-cover.svg",
+      alt: "Block Puzzle Pop Android game showcase",
+      caption: "Product showcase visual for Block Puzzle Pop (Google Play).",
       kind: "editorial-title-card",
       width: 1200,
       height: 675,
     },
-    gallery: [],
+    gallery: [
+      {
+        src: "/images/projects/block-puzzle-pop/01-block-puzzle-pop-cover.svg",
+        alt: "Block Puzzle Pop Android game showcase",
+        caption: "Product showcase visual for Block Puzzle Pop (Google Play).",
+        kind: "editorial-title-card",
+        width: 1200,
+        height: 675,
+      },
+    ],
     seo: {
       title: "Block Puzzle Pop | Zaid Rafiq – Project Portfolio",
       description:
