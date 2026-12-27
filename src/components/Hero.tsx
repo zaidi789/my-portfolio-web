@@ -138,7 +138,7 @@ const Hero = () => {
                 {[
                   { label: "Years of experience", value: "4+" },
                   { label: "Products in production", value: "12+" },
-                  { label: "UI surfaces delivered", value: "25+" },
+                  { label: "UI surfaces delivered", value: "30+" },
                 ].map((item) => (
                   <div
                     key={item.label}

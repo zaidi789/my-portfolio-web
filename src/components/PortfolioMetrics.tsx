@@ -6,7 +6,7 @@ import { Briefcase, Layers3, Smartphone, Users } from "lucide-react";
 const metrics = [
   { label: "Years shipping mobile software", value: "4+", icon: Briefcase },
   { label: "Products running in production", value: "12+", icon: Smartphone },
-  { label: "Distinct app surfaces delivered", value: "25+", icon: Layers3 },
+  { label: "Distinct app surfaces delivered", value: "30+", icon: Layers3 },
   { label: "Typical client mix", value: "B2B and consumer", icon: Users },
 ];
 

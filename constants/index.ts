@@ -9,14 +9,14 @@ export const profile = {
   location: "Lahore, Pakistan",
   email: "zaid.rafiq.dev@gmail.com",
   summary:
-    "Nearly five years of experience building production iOS, Android, and Next.js platforms. I specialize in React Native, TypeScript, Node.js, NestJS, and PostgreSQL—using AI-first engineering workflows, real-time architectures, and automated CI/CD to ship scalable products.",
+    "Senior React Native developer with 4+ years of experience delivering 30+ applications for iOS, Android, and the web. Led development of Styley, an AI image generation app, and designed a restaurant POS system with five interfaces sharing real-time order updates—building mobile apps and backend services with TypeScript, Node.js, and PostgreSQL using AI-assisted workflows and CI/CD pipelines.",
   hero: {
     eyebrow: "FULL STACK MOBILE & AI-FIRST ENGINEERING",
     title: "Senior React Native Developer",
     subhead:
       "Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer | TypeScript • Node.js • NestJS | iOS & Android",
     description:
-      "Nearly five years of experience building production iOS, Android, and Next.js platforms. I specialize in React Native, TypeScript, Node.js, NestJS, and PostgreSQL—using AI-first engineering workflows, real-time architectures, and automated CI/CD to ship scalable products.",
+      "4+ years of experience delivering 30+ applications for iOS, Android, and the web. Led development of Styley (AI image generation) and designed a 5-interface real-time restaurant POS system. Builds mobile apps and backend services with TypeScript, Node.js, NestJS, and PostgreSQL—using AI-assisted workflows and automated CI/CD pipelines.",
     primaryCta: "Explore projects",
     secondaryCta: "Download Resume",
   },
@@ -34,7 +34,7 @@ export const profile = {
 const stats = [
   { label: "Years Experience", value: "4+", icon: Award },
   { label: "Grouped Case Studies", value: "16+", icon: Code },
-  { label: "Mobile & Web Apps", value: "25+", icon: Smartphone },
+  { label: "Mobile & Web Apps", value: "30+", icon: Smartphone },
 ];
 
 const experiences = [
@@ -47,7 +47,7 @@ const experiences = [
     description:
       "Leading production mobile and full-stack product delivery across iOS, Android, and Next.js—architecting multi-interface POS ecosystems, dual-app marketplaces, geospatial rental platforms, and automated CI/CD release pipelines.",
     achievements: [
-      "Architected a modular Restaurant POS ecosystem across Customer, Kitchen, Kiosk and Admin interfaces.",
+      "Architected a modular Restaurant POS ecosystem with five interfaces sharing order updates in real time.",
       "Led the end-to-end launch of HumRahi across iOS and Android with verified matchmaking and subscriptions.",
       "Engineered NeighborHold and NeighborHolder dual-app parcel-holding marketplace across iOS and Android.",
       "Built GloBar salon POS applications for booking, payments, staff scheduling, and tablet check-in.",

@@ -13,7 +13,7 @@ const About = () => {
   const stats = [
     { label: "Years experience", value: "4+", icon: Award },
     { label: "Shipped products", value: "12+", icon: Code },
-    { label: "App surfaces", value: "25+", icon: Smartphone },
+    { label: "App surfaces", value: "30+", icon: Smartphone },
     { label: "Platforms", value: "iOS · Android", icon: Cloud },
   ];
 
