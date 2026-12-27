@@ -27,7 +27,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/zaid-rafiq-a6132128a/",
     github: "https://github.com/zaidrafiq01",
     portfolioPdf: "/downloads/zaid-rafiq-portfolio.pdf",
-    resumePdf: "/Zaid_Resume.pdf",
+    resumePdf: "/Zaid_Rafiq_Resume.pdf",
   },
 };
 

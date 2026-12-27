@@ -188,7 +188,7 @@ const Hero = () => {
                     <ArrowRight className="ml-2 h-[18px] w-[18px]" />
                   </Button>
                 </Link>
-                <Link href="/Zaid_Resume.pdf" className="sm:min-w-0">
+                <Link href="/Zaid_Rafiq_Resume.pdf" className="sm:min-w-0">
                   <Button
                     variant="ghost"
                     size="lg"
