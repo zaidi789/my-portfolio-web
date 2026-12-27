@@ -217,6 +217,22 @@ export default function PortfolioPage() {
                     </Button>
 
                     <Button
+                      variant="outline"
+                      size="lg"
+                      asChild
+                      className="border-2"
+                    >
+                      <a
+                        href={profile.publicLinks.portfolioPdf}
+                        download="Zaid_Rafiq_Portfolio.pdf"
+                        className="flex items-center gap-2"
+                      >
+                        <FileText className="w-4 h-4" />
+                        Download Portfolio
+                      </a>
+                    </Button>
+
+                    <Button
                       variant="ghost"
                       size="lg"
                       onClick={() => {
