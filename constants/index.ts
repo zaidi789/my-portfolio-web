@@ -9,14 +9,14 @@ export const profile = {
   location: "Lahore, Pakistan",
   email: "zaid.rafiq.dev@gmail.com",
   summary:
-    "Senior React Native developer with 4+ years of experience delivering 30+ applications for iOS, Android, and the web. Led development of Styley, an AI image generation app, and designed a restaurant POS system with five interfaces sharing real-time order updates—building mobile apps and backend services with TypeScript, Node.js, and PostgreSQL using AI-assisted workflows and CI/CD pipelines.",
+    "Nearly five years of experience building production iOS, Android, and Next.js platforms—delivering 30+ applications across mobile and web. Led development of Styley (AI image generation) and designed a 5-interface real-time restaurant POS system. I specialize in React Native, TypeScript, Node.js, NestJS, and PostgreSQL—using AI-first engineering workflows and automated CI/CD to ship scalable products.",
   hero: {
     eyebrow: "FULL STACK MOBILE & AI-FIRST ENGINEERING",
     title: "Senior React Native Developer",
     subhead:
       "Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer | TypeScript • Node.js • NestJS | iOS & Android",
     description:
-      "4+ years of experience delivering 30+ applications for iOS, Android, and the web. Led development of Styley (AI image generation) and designed a 5-interface real-time restaurant POS system. Builds mobile apps and backend services with TypeScript, Node.js, NestJS, and PostgreSQL—using AI-assisted workflows and automated CI/CD pipelines.",
+      "Nearly five years of experience building production iOS, Android, and Next.js platforms—delivering 30+ applications across mobile and web. I specialize in React Native, TypeScript, Node.js, NestJS, and PostgreSQL—using AI-first engineering workflows, real-time architectures, and automated CI/CD to ship scalable products.",
     primaryCta: "Explore projects",
     secondaryCta: "Download Resume",
   },
