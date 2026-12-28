@@ -169,8 +169,8 @@ const Contact = () => {
     {
       icon: Phone,
       label: "Phone",
-      value: "+92 341 5634031",
-      href: "tel:+923415634031",
+      value: "+92 302 7924491",
+      href: "tel:+923027924491",
     },
     {
       icon: MapPin,
