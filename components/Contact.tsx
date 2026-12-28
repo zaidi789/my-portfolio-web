@@ -175,7 +175,7 @@ const Contact = () => {
     {
       icon: MapPin,
       label: "Location",
-      value: "Johar Town, Lahore, Pakistan",
+      value: "156 Block M, Johar Town, Lahore, Pakistan",
       href: "#",
     },
   ];
