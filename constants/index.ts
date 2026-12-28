@@ -6,7 +6,7 @@ export const profile = {
   headline:
     "Senior React Native Developer | Full Stack Mobile Application Developer | AI-First Engineer | TypeScript • Node.js • NestJS | iOS & Android",
   role: "Senior React Native Developer",
-  location: "Lahore, Pakistan",
+  location: "Johar Town, Lahore, Pakistan",
   email: "zaid.rafiq.dev@gmail.com",
   summary:
     "Nearly five years of experience building production iOS, Android, and Next.js platforms—delivering 30+ applications across mobile and web. Led development of Styley (AI image generation) and designed a 5-interface real-time restaurant POS system. I specialize in React Native, TypeScript, Node.js, NestJS, and PostgreSQL—using AI-first engineering workflows and automated CI/CD to ship scalable products.",

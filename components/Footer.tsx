@@ -199,7 +199,7 @@ const Footer = () => {
               </div>
               <div>
                 <p className="text-sm text-muted-foreground mb-1">Location</p>
-                <p className="text-sm">Lahore, Pakistan</p>
+                <p className="text-sm">Johar Town, Lahore, Pakistan</p>
               </div>
               <div className="flex flex-wrap gap-3 text-sm">
                 <a
