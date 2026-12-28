@@ -70,9 +70,9 @@ const Navigation = () => {
   return (
     <>
       <motion.nav
-        initial={{ y: -100 }}
-        animate={{ y: 0 }}
-        transition={{ duration: 0.8 }}
+        initial={{ y: -60, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.4, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
             ? "glass backdrop-blur-xl border-b border-border/50"
@@ -183,7 +183,7 @@ const Navigation = () => {
             opacity: isMobileMenuOpen ? 1 : 0,
             height: isMobileMenuOpen ? "auto" : 0,
           }}
-          transition={{ duration: 0.3 }}
+          transition={{ duration: 0.22, ease: "easeOut" }}
           className={`md:hidden overflow-hidden glass-strong border-t border-border/50 ${
             isMobileMenuOpen ? "pointer-events-auto" : "pointer-events-none"
           }`}

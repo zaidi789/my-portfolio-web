@@ -21,9 +21,10 @@ export function ProjectCard({ project, delay = 0 }: ProjectCardProps) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ delay: Math.min(delay, 0.5), duration: 0.45 }}
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: "some" }}
+      transition={{ delay: Math.min(delay, 0.25), duration: 0.32, ease: "easeOut" }}
       className="w-full h-full"
     >
       <DraggableCardBody className="relative group w-full h-full rounded-2xl overflow-hidden border border-border/50 bg-card/80 flex flex-col">

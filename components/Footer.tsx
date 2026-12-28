@@ -83,9 +83,10 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Section */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            viewport={{ once: true, amount: "some" }}
+            transition={{ duration: 0.4, ease: "easeOut" }}
             className="lg:col-span-2"
           >
             <button
@@ -143,9 +144,10 @@ const Footer = () => {
 
           {/* Quick Links */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.6 }}
+            viewport={{ once: true, amount: "some" }}
+            transition={{ delay: 0.1, duration: 0.4, ease: "easeOut" }}
           >
             <h4 className="font-semibold mb-6 text-primary">Quick Links</h4>
             <ul className="space-y-3">
@@ -179,9 +181,10 @@ const Footer = () => {
 
           {/* Contact Info */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4, duration: 0.6 }}
+            viewport={{ once: true, amount: "some" }}
+            transition={{ delay: 0.18, duration: 0.4, ease: "easeOut" }}
           >
             <h4 className="font-semibold mb-6 text-primary">Get in Touch</h4>
             <div className="space-y-4">
@@ -249,7 +252,8 @@ const Footer = () => {
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          transition={{ delay: 0.6, duration: 0.6 }}
+          viewport={{ once: true, amount: "some" }}
+          transition={{ delay: 0.25, duration: 0.4, ease: "easeOut" }}
           className="pt-8 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-4"
         >
           <div className="flex items-center gap-2 text-sm text-muted-foreground">

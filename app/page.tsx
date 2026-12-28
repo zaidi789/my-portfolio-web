@@ -56,12 +56,10 @@ import {
 export default function PortfolioPage() {
   return (
     <>
-      {/* Particles Background - Reduced on mobile */}
+      {/* Particles Background */}
       <Particles
         className="fixed inset-0 pointer-events-none"
-        quantity={
-          typeof window !== "undefined" && window.innerWidth < 768 ? 20 : 50
-        }
+        quantity={35}
         ease={80}
         color="#ffffff"
         refresh={false}
@@ -97,9 +95,9 @@ export default function PortfolioPage() {
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-[80vh] max-w-[1600px] mx-auto">
               {/* Left Side - Information */}
               <motion.div
-                initial={{ opacity: 0, x: -50 }}
+                initial={{ opacity: 0, x: -30 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8 }}
+                transition={{ duration: 0.5, ease: "easeOut" }}
                 className="space-y-8 text-center lg:text-left"
               >
                 {/* Greeting */}
@@ -268,9 +266,9 @@ export default function PortfolioPage() {
 
               {/* Right Side - Orbiting Circles */}
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
+                initial={{ opacity: 0, x: 30 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.2 }}
+                transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
                 className="flex items-center justify-center overflow-hidden sm:overflow-visible"
               >
                 <BlurFade delay={0.4} inView>
@@ -309,7 +307,8 @@ export default function PortfolioPage() {
                               alt={skill.name}
                               width={40}
                               height={40}
-                              className="object-contain"
+                              style={{ width: "auto", height: "auto" }}
+                              className="max-w-[40px] max-h-[40px] object-contain"
                             />
                           </div>
                         ))}
@@ -348,7 +347,8 @@ export default function PortfolioPage() {
                               alt={skill.name}
                               width={36}
                               height={36}
-                              className="object-contain"
+                              style={{ width: "auto", height: "auto" }}
+                              className="max-w-[36px] max-h-[36px] object-contain"
                             />
                           </div>
                         ))}
@@ -385,7 +385,8 @@ export default function PortfolioPage() {
                               alt={skill.name}
                               width={32}
                               height={32}
-                              className="object-contain"
+                              style={{ width: "auto", height: "auto" }}
+                              className="max-w-[32px] max-h-[32px] object-contain"
                             />
                           </div>
                         ))}
@@ -478,14 +479,19 @@ export default function PortfolioPage() {
                       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
                         {categorySkills.map((skill: any, idx: number) => (
                           <motion.div
-                            key={idx}
-                            initial={{ opacity: 0, scale: 0.9 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            transition={{ delay: idx * 0.05 }}
-                            whileHover={{ scale: 1.08, y: -2 }}
+                            key={skill.name}
+                            initial={{ opacity: 0, scale: 0.94 }}
+                            whileInView={{ opacity: 1, scale: 1 }}
+                            viewport={{ once: true, amount: "some" }}
+                            transition={{
+                              delay: Math.min(idx * 0.02, 0.2),
+                              duration: 0.25,
+                              ease: "easeOut",
+                            }}
+                            whileHover={{ scale: 1.06, y: -2 }}
                             className="group"
                           >
-                            <div className="bg-background/50 backdrop-blur-sm border border-border/50 rounded-xl p-3 flex flex-col items-center gap-2 hover:shadow-md hover:border-primary/50 hover:bg-background transition-all duration-300 cursor-pointer">
+                            <div className="bg-background/50 backdrop-blur-sm border border-border/50 rounded-xl p-3 flex flex-col items-center gap-2 hover:shadow-md hover:border-primary/50 hover:bg-background transition-all duration-200 cursor-pointer">
                               {/* Skill Icon */}
                               <div className="w-12 h-12 relative flex items-center justify-center">
                                 <Image
@@ -493,7 +499,8 @@ export default function PortfolioPage() {
                                   alt={skill.name}
                                   width={48}
                                   height={48}
-                                  className="object-contain group-hover:scale-110 transition-transform duration-300"
+                                  style={{ width: "auto", height: "auto" }}
+                                  className="max-w-[44px] max-h-[44px] object-contain group-hover:scale-110 transition-transform duration-200"
                                 />
                               </div>
 
@@ -614,7 +621,8 @@ export default function PortfolioPage() {
                         alt={exp.title}
                         width={40}
                         height={40}
-                        className="object-contain rounded-full"
+                        style={{ width: "auto", height: "auto" }}
+                        className="max-w-[32px] max-h-[32px] object-contain rounded-full"
                       />
                     }
                   >
