@@ -74,7 +74,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="relative py-16 px-4 lg:px-8 mt-24 overflow-hidden">
+    <footer className="relative py-14 px-4 lg:px-8 mt-12 border-t border-border/50 overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 tech-grid opacity-5" />
       <div className="absolute inset-0 bg-linear-to-t from-background to-transparent" />

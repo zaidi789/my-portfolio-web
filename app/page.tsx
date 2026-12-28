@@ -65,11 +65,6 @@ export default function PortfolioPage() {
         refresh={false}
       />
 
-      {/* Theme Toggle - Fixed Position (collision-free across all breakpoints) */}
-      <div className="fixed bottom-6 left-6 z-50">
-        <AnimatedThemeToggler />
-      </div>
-
       <main className="relative min-h-screen overflow-x-hidden">
         {/* Hero Section */}
         <section
@@ -418,7 +413,7 @@ export default function PortfolioPage() {
         <section
           id="skills"
           aria-labelledby="skills-heading"
-          className="relative min-h-screen flex items-center justify-center py-24 px-4 lg:px-8 overflow-hidden bg-secondary/10"
+          className="relative flex items-center justify-center py-20 lg:py-28 px-4 lg:px-8 overflow-hidden bg-secondary/10"
         >
           {/* Scroll-Based Velocity Text */}
           <div className="hidden lg:block" aria-hidden="true">
@@ -524,7 +519,7 @@ export default function PortfolioPage() {
         <section
           id="projects"
           aria-labelledby="projects-heading"
-          className="relative min-h-screen flex items-center justify-center py-24 px-4 lg:px-8 bg-secondary/20"
+          className="relative flex items-center justify-center py-20 lg:py-28 px-4 lg:px-8 bg-secondary/20"
         >
           <div className="hidden lg:block" aria-hidden="true">
             <ScrollVelocityRow
@@ -578,7 +573,7 @@ export default function PortfolioPage() {
         {/* Experience & Education Section */}
         <section
           id="experience"
-          className="relative min-h-screen flex items-center justify-center py-24 px-4 lg:px-8 overflow-hidden"
+          className="relative flex items-center justify-center py-20 lg:py-28 px-4 lg:px-8 overflow-hidden"
         >
           <Meteors number={20} />
 
@@ -640,8 +635,8 @@ export default function PortfolioPage() {
             </div>
 
             {/* Education & Services */}
-            <div className="max-w-[1400px] mx-auto mt-20 grid lg:grid-cols-2 gap-8 px-4">
-              <div className="rounded-2xl border border-border/60 bg-card/70 p-6 md:p-8 space-y-6">
+            <div className="max-w-[1600px] mx-auto mt-16 grid lg:grid-cols-2 gap-6 sm:gap-8 px-1 sm:px-4">
+              <div className="rounded-2xl border border-border/60 bg-card/70 p-6 md:p-8 space-y-6 shadow-sm">
                 <div>
                   <h3 className="text-2xl font-bold mb-1">Education</h3>
                   <p className="text-sm text-muted-foreground">
@@ -652,7 +647,7 @@ export default function PortfolioPage() {
                   {education.map((edu) => (
                     <div
                       key={edu.degree}
-                      className="p-4 rounded-xl border border-border/50 bg-background/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+                      className="p-4 rounded-xl border border-border/50 bg-background/60 hover:border-primary/40 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-2"
                     >
                       <div>
                         <h4 className="font-semibold">{edu.degree}</h4>
@@ -660,7 +655,7 @@ export default function PortfolioPage() {
                           {edu.institution}
                         </p>
                       </div>
-                      <span className="text-xs font-mono text-primary shrink-0">
+                      <span className="text-xs font-mono font-semibold text-primary bg-primary/10 px-2.5 py-1 rounded-full shrink-0 self-start sm:self-center">
                         {edu.period}
                       </span>
                     </div>
@@ -668,7 +663,7 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-border/60 bg-card/70 p-6 md:p-8 space-y-6">
+              <div className="rounded-2xl border border-border/60 bg-card/70 p-6 md:p-8 space-y-6 shadow-sm">
                 <div>
                   <h3 className="text-2xl font-bold mb-1">How I Can Contribute</h3>
                   <p className="text-sm text-muted-foreground">
@@ -679,7 +674,7 @@ export default function PortfolioPage() {
                   {services.map((service) => (
                     <div
                       key={service.title}
-                      className="p-4 rounded-xl border border-border/50 bg-background/50 space-y-1.5"
+                      className="p-4 rounded-xl border border-border/50 bg-background/60 hover:border-primary/40 transition-colors space-y-1.5"
                     >
                       <h4 className="font-semibold text-sm">{service.title}</h4>
                       <p className="text-xs text-muted-foreground leading-relaxed">

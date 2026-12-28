@@ -221,7 +221,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative min-h-screen flex items-center justify-center py-24 px-4 lg:px-8 overflow-hidden"
+      className="relative flex items-center justify-center py-20 lg:py-24 px-4 lg:px-8 overflow-hidden"
     >
       {/* Background elements */}
       <div className="absolute inset-0 tech-grid opacity-10" />
@@ -447,14 +447,36 @@ const Contact = () => {
             </Card>
           </motion.div>
 
-          {/* Globe Component */}
+          {/* Right Column - Direct Contact & Globe */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
-            transition={{ delay: 0.4, duration: 0.8 }}
-            className="relative h-full min-h-[320px] sm:min-h-[420px] lg:min-h-[500px] flex items-center justify-center"
+            transition={{ delay: 0.25, duration: 0.5, ease: "easeOut" }}
+            className="flex flex-col justify-between gap-6"
           >
-            <Globe />
+            <div className="grid sm:grid-cols-3 gap-3">
+              {contactInfo.map((info) => (
+                <a
+                  key={info.label}
+                  href={info.href}
+                  className="rounded-xl border border-border/60 bg-card/70 p-4 hover:border-primary/40 transition-colors flex flex-col gap-1.5"
+                >
+                  <div className="flex items-center gap-2 text-primary">
+                    <info.icon className="w-4 h-4 shrink-0" />
+                    <span className="text-xs font-semibold uppercase tracking-wider">
+                      {info.label}
+                    </span>
+                  </div>
+                  <span className="text-xs sm:text-sm font-medium text-foreground truncate">
+                    {info.value}
+                  </span>
+                </a>
+              ))}
+            </div>
+
+            <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] lg:min-h-[420px] flex items-center justify-center">
+              <Globe />
+            </div>
           </motion.div>
         </div>
       </div>

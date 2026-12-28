@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react"
 import createGlobe, { COBEOptions } from "cobe"
 import { useMotionValue, useSpring } from "motion/react"
+import { useTheme } from "next-themes"
 
 import { cn } from "@/lib/utils"
 
@@ -51,6 +52,8 @@ export function Globe({
   className?: string
   config?: CobeOptionsWithRender
 }) {
+  const { resolvedTheme } = useTheme()
+  const isDark = resolvedTheme === "dark"
   let phi = 0
   let width = 0
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -91,6 +94,11 @@ export function Globe({
 
     const globeOptions: CobeOptionsWithRender = {
       ...config,
+      dark: isDark ? 1 : 0.25,
+      mapBrightness: isDark ? 6 : 4,
+      baseColor: isDark ? [0.28, 0.34, 0.46] : [0.88, 0.91, 0.97],
+      glowColor: isDark ? [0.18, 0.24, 0.38] : [0.82, 0.87, 0.95],
+      markerColor: isDark ? [251 / 255, 100 / 255, 21 / 255] : [37 / 255, 99 / 255, 235 / 255],
       width: width * 2,
       height: width * 2,
       onRender: (state) => {
@@ -111,7 +119,7 @@ export function Globe({
       globe.destroy()
       window.removeEventListener("resize", onResize)
     }
-  }, [rs, config])
+  }, [rs, config, isDark])
 
   return (
     <div

@@ -5,14 +5,13 @@ import { useRouter, usePathname } from "next/navigation";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Menu, X, Sun, Moon } from "lucide-react";
-import { useTheme } from "next-themes";
+import { Menu, X } from "lucide-react";
+import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
-  const { theme, setTheme } = useTheme();
   const router = useRouter();
   const pathname = usePathname();
 
@@ -45,10 +44,6 @@ const Navigation = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  const toggleTheme = () => {
-    setTheme(theme === "dark" ? "light" : "dark");
-  };
 
   const scrollToSection = (href: string) => {
     // Check if we're on the home page
@@ -141,8 +136,9 @@ const Navigation = () => {
             </div>
 
             {/* Right side actions */}
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-3">
               {/* Theme toggle */}
+              <AnimatedThemeToggler />
 
               {/* Hire Me Button */}
               <Button
@@ -235,7 +231,7 @@ const Navigation = () => {
           variant="secondary"
           className="glass px-4 py-2 hover:bg-accent hover:text-accent-foreground transition-all duration-300"
         >
-          <div className="w-2 h-2 bg-green rounded-full mr-2 animate-pulse" />
+          <div className="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-pulse" />
           Available for hire
         </Badge>
       </motion.div>
